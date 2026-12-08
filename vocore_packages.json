@@ -7,10 +7,10 @@
             "name": "GPS (mapa do ETS2)",
             "description": "Mapa do Euro Truck Simulator 2 com cidades e mar, para usar a tela VoCore como GPS.",
             "author": "Cargo Simuladores",
-            "version": "1.1.0",
-            "url": "https://github.com/jandisonsantos/device-configs/releases/download/vocore-packages/gps-ets2-1.1.0.zip",
-            "sha256": "4d7ab93b367574ef7b679dfa3b50f9b4c856e4b5229426864f078ed285225bc7",
-            "size": 813418
+            "version": "1.2.0",
+            "url": "https://github.com/jandisonsantos/device-configs/releases/download/vocore-packages/gps-ets2-1.2.0.zip",
+            "sha256": "2ec682a1b753ac40b369980c0c29b45afe2705ed4127a2087473aac9f9a48b54",
+            "size": 25434468
         },
         {
             "id": "gps-rotas-brasil",
