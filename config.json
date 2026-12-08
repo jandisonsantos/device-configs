@@ -1,5 +1,5 @@
 {
-  "version": 4.38,
+  "version": 4.39,
   "controllers": [
     {
       "name": "Central de Comandos",
@@ -4878,7 +4878,8 @@
           "additionalLights": false,
           "additionalPlusLights": false,
           "RGBLights": false
-        }
+        },
+        "hasConfigPage": true
       },
       "buttons": []
     },
