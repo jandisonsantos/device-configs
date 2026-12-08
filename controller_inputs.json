@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "inputs": [
     {
       "name": "parkingbrake",
@@ -525,6 +525,12 @@
       "label": "Ação Rápida 3",
       "group": "Ações Rápidas",
       "defaultKeyboardKey": ""
+    },
+    {
+      "name": "mpptt",
+      "label": "Pressionar para falar",
+      "group": "Comboio",
+      "defaultKeyboardKey": "x"
     }
   ]
 }
