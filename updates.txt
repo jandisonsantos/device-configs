@@ -1,10 +1,10 @@
 ;aiu;
 [Update1]
-Name=Central de controles 3.0.09
-Description=nova tela de ferramentas, com a opcao de ajuste de tres monitores
-URL=https://github.com/jandisonsantos/cargo-simuladores-downloads/releases/download/v3.0.09/cargo_simuladores_central_controles_3.0.09.exe
-Size=44230170
-ServerFileName=cargo_simuladores_central_controles_3.0.09.exe
+Name=Central de controles 3.0.10
+Description=Ferramentas: Teste de controles. Ferramentas: Mais controles no ETS2 e ATS (10 slots de controle no jogo).
+URL=https://github.com/jandisonsantos/cargo-simuladores-downloads/releases/download/v3.0.10/cargo_simuladores_central_controles_3.0.10.exe
+Size=44327543
+ServerFileName=cargo_simuladores_central_controles_3.0.10.exe
 FilePath=[APPDIR]ChaveDeSetaETS2.exe
-Version=3.0.09
+Version=3.0.10
 Replaces=All
