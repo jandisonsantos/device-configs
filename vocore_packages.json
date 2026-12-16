@@ -59,6 +59,17 @@
             "sha256": "28bcba3c006f386afc6c175cfffa2bc4e73dd63252c15f70257d348fb3c8b5a4",
             "size": 412788,
             "folder": "Button Box Dash"
+        },
+        {
+            "id": "slots-controles",
+            "type": "plugin",
+            "name": "Mais controles no ETS2 e ATS",
+            "description": "Plugin do ETS2 e do ATS com 10 slots de controle (o jogo tem 5). A Central instala em Ferramentas.",
+            "author": "Cargo Simuladores",
+            "version": "2.0.0",
+            "url": "https://github.com/jandisonsantos/device-configs/releases/download/vocore-packages/slots-controles-2.0.0.dll",
+            "sha256": "9777e28b1696f885c7c436089a1faab472f9770ade5e21bb159f63cca114eb39",
+            "size": 166400
         }
     ]
 }
