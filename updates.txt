@@ -1,10 +1,10 @@
 ;aiu;
 [Update1]
-Name=Central de controles 3.0.10
-Description=Ferramentas: Teste de controles. Ferramentas: Mais controles no ETS2 e ATS (10 slots de controle no jogo).
-URL=https://github.com/jandisonsantos/cargo-simuladores-downloads/releases/download/v3.0.10/cargo_simuladores_central_controles_3.0.10.exe
-Size=44327543
-ServerFileName=cargo_simuladores_central_controles_3.0.10.exe
+Name=Central de controles 3.0.14
+Description=Mais controles no ETS2 e ATS volta a funcionar e se adapta sozinho as atualizacoes do jogo, e Monitores ganha o Modo da imagem.
+URL=https://github.com/jandisonsantos/cargo-simuladores-downloads/releases/download/v3.0.14/cargo_simuladores_central_controles_3.0.14.exe
+Size=44346134
+ServerFileName=cargo_simuladores_central_controles_3.0.14.exe
 FilePath=[APPDIR]ChaveDeSetaETS2.exe
-Version=3.0.10
+Version=3.0.14
 Replaces=All
