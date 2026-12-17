@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "inputs": [
     {
       "name": "parkingbrake",
@@ -535,37 +535,37 @@
     {
       "name": "cam3",
       "label": "Câmera de visão superior",
-      "group": "Controles de câmera",
+      "group": "Controle de câmera",
       "defaultKeyboardKey": "3"
     },
     {
       "name": "cam4",
       "label": "Câmera de teto",
-      "group": "Controles de câmera",
+      "group": "Controle de câmera",
       "defaultKeyboardKey": "4"
     },
     {
       "name": "cam5",
       "label": "Câmera de janela",
-      "group": "Controles de câmera",
+      "group": "Controle de câmera",
       "defaultKeyboardKey": "5"
     },
     {
       "name": "cam6",
       "label": "Câmera de para-choque",
-      "group": "Controles de câmera",
+      "group": "Controle de câmera",
       "defaultKeyboardKey": "6"
     },
     {
       "name": "cam7",
       "label": "Câmera sobre a roda",
-      "group": "Controles de câmera",
+      "group": "Controle de câmera",
       "defaultKeyboardKey": "7"
     },
     {
       "name": "cam8",
       "label": "Câmera cinematográfica",
-      "group": "Controles de câmera",
+      "group": "Controle de câmera",
       "defaultKeyboardKey": "8"
     }
   ]
